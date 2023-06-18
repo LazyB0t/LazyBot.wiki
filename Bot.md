@@ -1,3 +1,5 @@
+## Bot
+### Child: Replies
 The "Bot" element is the main element of your xml document, since all further instructions of your bot are described within it.  
 Your xml file should begin with this element.
 
