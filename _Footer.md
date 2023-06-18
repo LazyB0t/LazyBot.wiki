@@ -1,2 +1,0 @@
-- ### Child: Replies
-- ### Attributes: token
