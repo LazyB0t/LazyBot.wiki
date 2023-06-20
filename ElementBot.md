@@ -7,6 +7,10 @@ Your xml file should begin with this element.
 - ### token  
 The **token** is a required attribute of the "Bot" element and must contain the API Token of your bot.
 
+## Valid values
+- [**Element Replies**]()  
+min number = 1; max number = unlimited
+
 ## Example:
 ```xml
 <Bot token="api_token">
@@ -15,6 +19,3 @@ The **token** is a required attribute of the "Bot" element and must contain the 
     </Replies>
 </Bot>
 ```
-
-## Child elements
-- [**Replies**]()  
