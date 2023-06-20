@@ -11,11 +11,12 @@ The **token** is a required attribute of the "Bot" element and must contain the 
 - [**Element Replies**]()  
 min number = 1; max number = unlimited
 
-## Example:
+## Example
 ```xml
 <Bot token="api_token">
     <Replies>
         ...
     </Replies>
+    ...
 </Bot>
 ```
