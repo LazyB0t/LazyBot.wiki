@@ -9,7 +9,7 @@ Your xml file should begin with this element.
 - ### token  
 The **token** is a required attribute of the "Bot" element and must contain the API Token of your bot.
 
-A simple example:
+## Example:
 ```xml
 <Bot token="api_token">
     <Replies>
